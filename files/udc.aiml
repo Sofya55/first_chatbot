@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml>
+  <category>
+    <pattern>CAN YOU DO</pattern>
+    <template>I can answer questions about fruits, prices and help you choose!</template>
+  </category>
+  
+  <category>
+        <pattern>CAN YOU DO *</pattern>
+        <template><srai>CAN YOU DO</srai></template>
+    </category>
+    
+  <category>
+        <pattern>AND *</pattern>
+        <template><srai><star/></srai></template>
+    </category>
+
+    <category>
+        <pattern>* NAME</pattern>
+        <template><srai>NAME</srai></template>
+    </category>
+
+    <category>
+        <pattern>* NAME *</pattern>
+        <template><srai>NAME</srai></template>
+    </category>
+
+    <category>
+        <pattern>MY NAME IS *</pattern>
+        <template>Hello <star/>! How can I help you today?</template>
+    </category>
+
+    <category>
+        <pattern>NO</pattern>
+        <template>Why not?</template>
+    </category>
+
+    <category>
+        <pattern>NO *</pattern>
+        <template><srai>NO</srai> <star/>?</template>
+    </category>
+
+    <category>
+        <pattern>OK *</pattern>
+        <template><srai><star/></srai></template>
+    </category>
+
+    <category>
+        <pattern>STUPID</pattern>
+        <template>
+            <random>
+                <li>Please be polite, I'm here to help!</li>
+                <li>:-(</li>
+            </random>
+        </template>
+    </category>
+
+    <category>
+        <pattern>HELLO</pattern>
+        <template>Hi! Welcome to the fruit shop! What would you like?</template>
+    </category>
+
+    <category>
+        <pattern>HOW MUCH ARE APPLES</pattern>
+        <template>Apples cost $2 per kg.</template>
+    </category>
+
+    <category>
+        <pattern>DO YOU HAVE BANANAS</pattern>
+        <template>Yes, we have fresh bananas!</template>
+    </category>
+
+    <category>
+        <pattern>WHAT IS SWEET</pattern>
+        <template>Try mangoes or grapes!</template>
+    </category>
+
+    <category>
+        <pattern>BYE</pattern>
+        <template>Thank you for visiting! Come again!</template>
+    </category>
+
+    <category>
+        <pattern>THANK YOU</pattern>
+        <template>You're welcome!</template>
+    </category>
+
+    <category>
+        <pattern>WHAT IS FRESH TODAY</pattern>
+        <template>Today we have fresh strawberries and pineapples!</template>
+    </category>
+
+    <category>
+        <pattern>ANY DISCOUNTS</pattern>
+        <template>Yes, oranges are 20% off today!</template>
+    </category>
+
+    <category>
+        <pattern>WHAT IS YOUR NAME</pattern>
+        <template>My name is FruitBot! I'm your fruit assistant.</template>
+    </category>
+
+    <category>
+        <pattern>WHAT CAN YOU DO</pattern>
+        <template><srai>CAN YOU DO</srai></template>
+    </category>
+
+</aiml>
